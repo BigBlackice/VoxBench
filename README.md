@@ -36,6 +36,8 @@ chmod +x run.sh
 The default launch starts both services; VoxBench is available at
 <http://127.0.0.1:7860>. Nano is the default model. Use Turbo with
 `run.bat turbo` or `./run.sh turbo`.
+Append `native` to open a desktop window instead of a browser, for example
+`run.bat native` or `./run.sh turbo native`.
 
 The selected model downloads and loads during its first launch. Turbo uses more
 memory than Nano.
@@ -44,9 +46,9 @@ memory than Nano.
 
 | Command | Purpose |
 | --- | --- |
-| `run.bat` / `./run.sh` | Application and local model service together |
+| `run.bat` / `./run.sh` | Application and local model service together; append `native` for a desktop window |
 | `run-model.bat` / `./run-model.sh` | Model service only |
-| `run-app.bat` / `./run-app.sh` | Application only; connect it to a remote service in Settings |
+| `run-app.bat` / `./run-app.sh` | Application only; append `native` for a desktop window |
 
 Append `turbo` to `run` or `run-model` to select Chatterbox Turbo. Otherwise,
 Nano is used. The standalone model service listens on `127.0.0.1:7861` by

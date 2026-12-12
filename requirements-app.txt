@@ -1,6 +1,6 @@
 beautifulsoup4==4.14.3
 fastapi==0.139.2
-nicegui==2.24.2
+nicegui[native]==2.24.2
 itsdangerous==2.2.0
 numpy==1.26.4
 pypdfium2==5.13.0

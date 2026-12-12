@@ -33,6 +33,7 @@ os.environ.setdefault("HF_HOME", str(MODEL_CACHE_DIR))
 
 AUTH_SETTINGS = load_auth_settings()
 SHARED_LOCAL_MODE = os.getenv("VOXBENCH_SHARED_LOCAL_MODE") == "1"
+NATIVE_MODE = os.getenv("VOXBENCH_NATIVE") == "1"
 MODEL_CONNECTION = ModelConnection(
     ModelConnectionSettings() if SHARED_LOCAL_MODE else None
 )
@@ -108,6 +109,7 @@ def main() -> None:
         port=AUTH_SETTINGS.port,
         title="VoxBench",
         favicon=PROJECT_DIR / "webui" / "static" / "favicon.png",
+        native=NATIVE_MODE,
         show=False,
         reload=False,
         loop=loop,
